@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────────────────────
+# AI Horror Story Generator - Requirements
+# Final Year CSE Major Project
+#
+# Install all dependencies with:
+#   pip install -r requirements.txt
+# ─────────────────────────────────────────────────────────────────────────────
+ 
+# ── Web Interface ─────────────────────────────────────────────────────────────
+streamlit>=1.32.0          # Main web framework — creates the UI with Python only
+ 
+# ── NLP Libraries ────────────────────────────────────────────────────────────
+nltk>=3.8.1                # Natural Language Toolkit — tokenization, POS tagging, stopwords
+ 
+# ── LLM API Clients (install at least one) ───────────────────────────────────
+anthropic>=0.21.0          # Anthropic Claude API client (recommended)
+openai>=1.12.0             # OpenAI GPT API client (alternative)
+ 
+# ── Environment Variable Management ──────────────────────────────────────────
+python-dotenv>=1.0.0       # Loads API keys from .env file securely
+ 
+# ── Database ─────────────────────────────────────────────────────────────────
+# sqlite3 is built into Python — no installation needed
+ 
+# ── Utility ──────────────────────────────────────────────────────────────────
+requests>=2.31.0           # For any raw HTTP calls (used by some integrations)
+gtts>=2.5.0                # Google Text-to-Speech for audiobook mode
+fpdf>=1.7.2                # PDF generation for story export
+ 
